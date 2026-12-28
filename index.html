@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bruno Lionel Raj, search and marketing automation</title>
+<meta name="claude:search" content="Portfolio site of a search and marketing automation specialist. Cobalt hero with his photo in front of the giant yellow word FOUND, sections that change shape as you scroll, three working SEO tools, career story and contact details.">
+<meta name="description" content="Search and marketing automation specialist. Six years across local SEO, technical SEO, AI search, email and n8n automation.">
+<meta name="theme-color" content="#12131a">
+<link rel="icon" href="assets/icon.png">
+<link rel="preload" href="assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Anton;src:url(assets/anton.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(assets/instrument.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:dark;--blue:#2a45e6;--black:#12131a;--yellow:#ffd21f;--red:#ff4b3a;--ink:#f7f7fa;--soft:#d3d5e0;--line:rgba(255,255,255,.22);--pad:max(5vw,20px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));--big:Anton,Impact,"Arial Narrow",sans-serif;--sans:"Instrument Sans",system-ui,sans-serif;--out:cubic-bezier(.2,.8,.2,1);--spring:linear(0,.009,.035 2.1%,.141,.281 6.7%,.723 12.9%,.938 16.7%,1.077,1.149 24.3%,1.163,1.154 29.9%,1.051 39.6%,.991,.974 53.8%,.997 69.8%,1.004 83.8%,1)}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--black)}
+body{margin:0;background:var(--black);color:var(--ink);font:clamp(17px,1.18vw,25px)/1.5 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}a{color:inherit}
+h2{font-weight:500;font-size:clamp(38px,5.4vw,132px);line-height:1;letter-spacing:-.045em;text-wrap:balance}
+h3{font-weight:600;font-size:clamp(21px,2.1vw,46px);line-height:1.2;letter-spacing:-.02em}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;flex:none}
+section{padding:clamp(104px,10vw,170px) var(--pad);overflow-x:clip}
+.top{display:flex;justify-content:space-between;align-items:end;gap:28px 48px;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,64px)}.top p{color:var(--soft);max-width:42ch}
+.pill{display:inline-flex;align-items:center;gap:16px;min-height:56px;padding:6px 6px 6px 24px;border:0;border-radius:99px;background:var(--black);color:var(--ink);font:600 clamp(17px,1.18vw,25px)/1 var(--sans);text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .15s}.pill:active{transform:scale(.96)}
+.pill.light{background:var(--ink);color:var(--black)}
+.pill i{width:44px;height:44px;border-radius:50%;background:var(--yellow);color:var(--black);display:grid;place-items:center;overflow:hidden}
+.pill i svg{grid-area:1/1;transition:transform .4s var(--out)}.pill i svg+svg{transform:translate(-34px)}.pill:hover i svg{transform:translate(34px)}.pill:hover i svg+svg{transform:none}
+.link{display:inline-block;padding:10px 0;font-weight:600;text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:7px}.link:hover{text-underline-offset:4px}
+
+/* header */
+#top{position:fixed;z-index:12;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px var(--pad);font-weight:600}
+#top::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(18,19,26,.78);-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5);box-shadow:0 1px 0 rgba(255,255,255,.12);opacity:0;transition:opacity .35s}
+#top.docked::before{opacity:1}#top a{text-decoration:none;padding-block:12px;white-space:nowrap}#top nav{display:flex;gap:26px}#top nav a:hover{text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:7px}
+.brand{font-weight:700;letter-spacing:-.045em;font-size:clamp(18px,2.35vw,50px);line-height:1.2;transition:color .35s}.docked .brand{color:var(--yellow)}
+
+/* hero: #home is the length of the scene, .pin is the stage that holds still */
+#home{padding:0;overflow:visible}.anim #home{height:calc(100svh + 115vh)}
+.pin{position:relative;min-height:100svh}
+#home .pin{height:100svh;min-height:min(600px,100svh);overflow:clip;isolation:isolate;background:radial-gradient(75% 90% at 62% 18%,#6d86ff 0,var(--blue) 46%,#1a2aa8 100%)}
+.anim #home .pin{position:sticky;top:0;height:100lvh}
+.anim #home:not(.live) .pin *{visibility:hidden}
+.word{position:absolute;left:2.5%;top:calc(var(--bar,74px) + 4px);width:95%;height:min(46%,calc(100% - 462px));overflow:visible;fill:var(--yellow);transform-origin:0 0}.word text,#big text{font:400 100px var(--big)}
+.star{position:absolute;left:50%;bottom:0;height:min(76%,50vw);aspect-ratio:1139/1193;transform:translateX(-44%)}
+.star img{position:absolute;inset:0;width:100%;height:100%;max-width:none}.star .shade{inset:-7% auto auto -14%;width:120%;height:120%}
+.query{position:absolute;left:44%;bottom:17%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;width:min(56%,22em);min-height:3.3em;padding:0 1.2em;border-radius:99px;background:#fff;color:var(--black);font-weight:600;font-size:clamp(16px,1.1vw,24px);box-shadow:0 18px 34px -10px rgba(0,0,0,.7)}
+.query b{font-weight:600;white-space:nowrap;overflow:hidden}.query b::after{content:"";display:inline-block;width:2px;height:1.1em;margin-left:3px;vertical-align:-.18em;background:var(--red)}
+.say{position:absolute;z-index:4;left:var(--pad);bottom:96px;width:min(28vw,560px)}.say h1{font-weight:500;font-size:clamp(25px,2.75vw,58px);line-height:1.06;letter-spacing:-.035em;text-wrap:balance}.say div{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;margin-top:20px}
+.aside{position:absolute;z-index:3;right:var(--pad);bottom:104px;width:min(18vw,340px)}
+.firms{position:absolute;z-index:3;right:var(--pad);top:120px;display:grid;gap:.25em;font:400 var(--z,34px)/1.15 var(--big)}.firms li{white-space:nowrap;transform-origin:0 50%}html:not(.anim) .firms{display:none}
+/* phones, opened foldables and upright tablets */
+.tall .word{height:33%}.tall .star{height:56%;bottom:21%}.tall #home .pin::after{content:"";position:absolute;z-index:2;inset:57% 0 0;background:linear-gradient(transparent,#1a2aa8 28%)}.tall .say{width:auto;right:var(--pad)}.tall .say h1{font-size:clamp(26px,5vw,46px);max-width:13em}@media(max-width:600px) and (max-height:700px){.tall .star{height:50%;bottom:27%}}.tall .query,.tall .aside,.side .query,.side .aside{display:none}
+/* a phone on its side */
+.side .word{height:min(36%,calc(100% - 222px))}.side .star{height:84%}.side .say{bottom:12px;width:46vw}.say .pill,.say .link{flex:none;white-space:nowrap}.side .say h1{font-size:clamp(19px,2.9vw,26px);max-width:11em}.side .say div{margin-top:8px;flex-wrap:nowrap;gap:16px}.side .say .pill{min-height:44px;padding:3px 3px 3px 16px;gap:10px;font-size:15px}.side .say .pill i{width:38px;height:38px}.side #top{padding-block:4px}
+
+/* results: one number at a time, each squeezing out the last */
+#results{padding:0;overflow-x:visible}#results .pin{padding:max(calc(var(--bar,74px) + 28px),13svh) var(--pad) clamp(96px,13svh,130px);display:flex;flex-direction:column}
+.num{display:flex;align-items:baseline;font:400 clamp(128px,21vw,440px)/1.12 var(--big);color:var(--yellow);white-space:nowrap}.num i{font-style:normal}.num small{font-size:.36em;margin-left:.16em}
+.rows{margin-top:36px}.rows article{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:4px 4vw;align-items:center;padding:28px 0;border-top:1px solid var(--line)}.rows p{color:var(--soft);margin-top:12px;max-width:52ch}
+.flow #results{height:calc(100svh + (var(--n) - 1)*82svh + 34svh)}.flow #results .pin{position:sticky;top:0;height:100svh;overflow:clip}.flow .rows{position:relative;flex:1}.flow .rows article{position:absolute;inset:0}.flow .num{font-size:min(21vw,52svh)}
+
+/* stack */
+#stack{background:radial-gradient(62% 50% at 104% 30%,rgba(42,69,230,.95),rgba(42,69,230,.3) 50%,transparent),radial-gradient(48% 40% at -4% 80%,rgba(42,69,230,.7),transparent),var(--black)}#stack h2{max-width:10em;margin-bottom:clamp(36px,5vw,64px)}
+.cells{display:grid;grid-template-columns:1.15fr 1fr;border-top:1px solid var(--line)}.cells>div{padding:clamp(28px,3.4vw,48px) 0;border-bottom:1px solid var(--line)}.cells>:nth-child(odd){padding-right:4vw;border-right:1px solid var(--line)}.cells>:nth-child(even){padding-left:4vw}
+.cells p{font-size:clamp(21px,2.05vw,48px);line-height:1.32;letter-spacing:-.02em;font-weight:500;margin-bottom:18px}.cells b{color:var(--yellow);font-size:1.15em;font-weight:600}.cells span{display:block;color:var(--soft)}
+
+/* tools */
+#tools{padding-inline:0}#tools .top{padding-inline:var(--pad);margin-bottom:0}
+.reelbox{position:relative;transform-origin:50% 100%}.reel{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--pad);padding:44px var(--pad) 20px;scrollbar-width:none}.reel::-webkit-scrollbar{display:none}
+.tool{flex:none;width:calc((100vw - 2*var(--pad) - 24px)/2);scroll-snap-align:start;border-radius:22px;padding:clamp(20px,2.4vw,34px);display:flex;flex-direction:column;gap:14px;color:var(--black)}
+.tool:nth-child(1){background:var(--yellow)}.tool:nth-child(2){background:#fff}.tool:nth-child(3){background:#c9d3ff}
+.tool h3{font-size:clamp(24px,2.3vw,32px)}.tool label{display:grid;gap:4px;font-weight:600;font-size:15px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tool input,.tool textarea,.tool select{width:100%;min-height:46px;padding:10px 14px;border:1.5px solid rgba(18,19,26,.55);border-radius:12px;background:#fff;color:var(--black);font:16px/1.4 var(--sans);color-scheme:light}.tool :focus-visible{outline-color:var(--black)}
+.tool pre{margin:0;padding:16px;border-radius:14px;background:var(--black);color:var(--ink);font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow:auto;height:210px}
+.tool small{font-size:14px}.tool .pill{align-self:start;margin-top:auto}.tool .pill i{background:var(--red)}
+.checks li{display:flex;gap:10px;padding:9px 0;border-top:1px solid rgba(18,19,26,.2);line-height:1.35}.checks b{flex:none;width:62px}.checks .no b{color:#c2210f}
+.score{font:400 64px/1.1 var(--big)}.score small{font:600 16px var(--sans)}
+.serp{background:#fff;border-radius:14px;padding:16px;font-family:Arial,sans-serif;overflow-wrap:anywhere}.serp b{display:block;font:400 20px/1.3 Arial,sans-serif;color:#1a0dab}.serp p{font-size:14px;line-height:1.55;color:#474747}
+.meter{height:8px;border-radius:9px;background:rgba(18,19,26,.18);overflow:hidden}.meter i{display:block;height:100%;width:0;background:var(--black);transition:width .3s}.meter.over i{background:#c2210f}
+.nav{position:absolute;top:50%;z-index:2;width:52px;height:52px;border:0;border-radius:16px;background:rgba(18,19,26,.85);box-shadow:inset 0 0 0 1.2px rgba(255,255,255,.5);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:opacity .2s}.nav:disabled{opacity:0;pointer-events:none}#prev{left:8px}#next{right:8px}
+
+/* story */
+#story{background:radial-gradient(60% 70% at 0 0,#2b2e40,transparent 70%)}#story .cols{display:grid;grid-template-columns:.9fr 1.1fr;gap:6vw;align-items:start}
+.intro{position:sticky;top:110px}.lead{font-size:clamp(18px,1.5vw,21px);margin-top:24px;max-width:46ch;color:var(--soft)}
+.steps{position:relative;padding-left:clamp(28px,3.4vw,64px)}.steps::before,.steps::after{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;border-radius:3px;background:var(--line)}.steps::after{background:var(--yellow);transform-origin:50% 0;transform:scaleY(var(--p,1))}
+.jobs li{padding-block:clamp(22px,5svh,70px)}.jobs b{display:block;font-weight:500;font-size:clamp(34px,5.6vw,132px);line-height:1;letter-spacing:-.05em;transition:color .35s}html:not(.anim) .jobs b,.jobs .lit b{color:var(--yellow)}.jobs small{display:block;font-size:16px;color:var(--soft);margin:4px 0 8px}.jobs p{max-width:52ch}
+
+/* yellow band: the colour opens from a block to the full width */
+#more::before{content:"";position:absolute;z-index:-1;inset:0;background:var(--yellow);border-radius:var(--r,0px);transform:scaleX(var(--sx,1))}
+#more{position:relative;isolation:isolate;color:var(--black);--line:rgba(18,19,26,.35)}#more :focus-visible{outline-color:var(--black)}#more .cols{display:grid;grid-template-columns:1fr 1fr}#more .cols>:first-child{padding-right:4vw;border-right:1px solid var(--line)}#more .cols>:last-child{padding-left:4vw}
+#more h2{font-size:clamp(31px,3.4vw,50px);margin-bottom:22px}summary,.can li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;border-top:1px solid var(--line);font-weight:600;font-size:18px;line-height:1.35}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary svg{transition:transform .3s}summary:hover svg{transform:translateX(6px)}[open] summary svg{transform:rotate(90deg)}details p{padding:0 40px 20px 0}
+
+/* contact */
+footer{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding-top:clamp(84px,8vw,110px);background:radial-gradient(70% 80% at 30% 0,#2c3049,var(--black) 70%);overflow:clip}
+.foot{width:100%;padding-inline:var(--pad);display:grid;grid-template-columns:1.4fr 1fr;gap:36px 6vw}
+#mail{display:block;font-weight:600;font-size:clamp(18px,2.1vw,28px);letter-spacing:-.02em;overflow-wrap:anywhere;padding:10px 0;margin:10px 0 12px;text-decoration:none}.acts{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
+.clocks{border-left:1px solid var(--line);padding-left:5vw;display:grid;gap:14px;align-content:start}.clocks div{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:10px}.clocks b{font-weight:500;font-size:clamp(26px,2.8vw,38px);line-height:1;letter-spacing:-.035em;font-variant-numeric:tabular-nums}.clocks p{color:var(--soft);font-size:16px}
+#big{display:block;width:95%;margin:0 auto;height:clamp(190px,40svh,620px);overflow:visible;fill:var(--yellow);touch-action:pan-y}
+
+/* dock: one glass panel */
+#dock{position:fixed;z-index:20;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:210px;height:52px;border-radius:18px;overflow:clip;isolation:isolate;color:#fff;font-weight:500;font-size:17px;background:rgba(18,19,26,.92);box-shadow:0 22px 44px -8px rgba(5,6,8,.6),0 2px 6px rgba(5,6,8,.3);transition:width .55s cubic-bezier(.22,1.1,.36,1),height .45s cubic-bezier(.22,1,.36,1)}
+@supports ((backdrop-filter:blur(2px)) or (-webkit-backdrop-filter:blur(2px))){#dock{background:linear-gradient(180deg,rgba(18,19,26,.5),rgba(18,19,26,.66));-webkit-backdrop-filter:blur(9px) saturate(1.9) brightness(.6);backdrop-filter:blur(9px) saturate(1.9) brightness(.6)}}
+#dock::before{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.16),transparent 14%,transparent 84%,rgba(255,255,255,.12)),radial-gradient(60% 46% at 50% 108%,rgba(255,255,255,.3),transparent);box-shadow:inset 0 0 0 1.2px rgba(255,255,255,.34),inset 0 -2px 1.5px rgba(255,255,255,.75),inset 2px 0 2px -1px rgba(255,255,255,.7),inset -2px 0 2px -1px rgba(255,255,255,.7),inset 0 -12px 16px -12px rgba(255,255,255,.45)}
+#now{position:absolute;inset:0;display:flex;align-items:center;gap:14px;width:100%;padding:0 20px;border:0;background:none;color:inherit;font:inherit;cursor:pointer;transition:opacity .2s}#now u{width:10px;height:10px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 4px rgba(255,210,31,.3),0 0 14px var(--yellow)}
+.roll{position:relative;flex:1;height:26px;overflow:clip;text-align:left}.roll b{position:absolute;inset:0;font-weight:500;line-height:26px;transition:transform .5s cubic-bezier(.22,1,.36,1),opacity .3s}
+#tabs{position:absolute;left:50%;top:0;height:100%;transform:translateX(-50%);display:flex;align-items:center;gap:2px;padding:6px;opacity:0;visibility:hidden;transition:opacity .2s}#tabs a{padding:0 16px;height:48px;display:grid;place-items:center;border-radius:16px;text-decoration:none;white-space:nowrap}
+#tabs a.on{color:var(--black);background:linear-gradient(180deg,#ffe97f,var(--yellow) 60%);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.7),0 4px 12px -2px rgba(0,0,0,.45)}
+#dock.open{width:var(--w);height:60px}#dock.open #now{opacity:0;pointer-events:none}#dock.open #tabs{opacity:1;visibility:visible}
+@media(max-width:600px){#tabs{width:100%}#tabs a{flex:1;padding:0;font-size:15px}}.side #dock{left:auto;right:var(--pad);transform:none;bottom:10px;height:44px;width:150px}.side #dock.open{width:var(--w);height:60px}
+#toast{position:fixed;z-index:30;left:50%;bottom:96px;transform:translate(-50%,30px);opacity:0;pointer-events:none;background:var(--ink);color:var(--black);font-weight:600;padding:12px 20px;border-radius:99px;transition:.35s var(--out);white-space:nowrap}#toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* headings rise word by word */
+.wd{display:inline-block;overflow:clip;vertical-align:top;padding:.08em .05em .2em;margin:-.08em -.05em -.2em}.wd>span{display:inline-block;transform:translateY(125%);transition:transform .9s var(--out) calc(var(--i)*55ms)}.seen .wd>span{transform:none}
+
+@media(max-width:1000px){.tool{width:calc(100vw - 2*var(--pad))}}
+@media(max-width:760px){
+#top{font-size:15px}#top nav{gap:15px}
+.rows article,.cells,#story .cols,#more .cols,.foot{grid-template-columns:minmax(0,1fr)}
+.cells>:nth-child(n){padding-inline:0;border-right:0}.intro{position:static}#more .cols>:nth-child(n){padding:0;border:0}#more .cols>:last-child{padding-top:56px}.clocks{border:0;padding:0}#big{height:210px}.nav{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{.wd>span{transform:none}#dock{display:none}#top{position:static}}
+</style>
+<noscript><style>@media(max-width:600px){.word{height:33%}.star{height:50%;bottom:28%}.say{width:auto;right:var(--pad)}.aside,.query{display:none}}#dock{display:none}</style></noscript>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="al" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol><symbol id="cp" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></symbol></svg>
+<header id="top"><a class="brand" href="#home">Bruno Lionel Raj</a><nav aria-label="Main"><a href="#results">Results</a><a href="#tools">Tools</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section id="home" data-tab="Home"><div class="pin">
+  <svg class="word" viewBox="2 0 226 87" preserveAspectRatio="none" aria-hidden="true"><text y="87">FOUND</text></svg>
+  <div class="star"><img class="shade" src="assets/shadow.webp" alt=""><img id="photo" fetchpriority="high" src="assets/bruno.webp" srcset="assets/bruno-s.webp 640w,assets/bruno.webp 1139w" sizes="(max-width:600px) 115vw,75vh" width="1139" height="1193" alt="Bruno Lionel Raj, in a black jacket and shirt">
+    <div class="query" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l5 5"/></svg><b id="typed">estate agents near me</b></div></div>
+  <div class="say"><h1>I’m Bruno. I get businesses found on Google and in AI answers.</h1><div><a class="pill" href="#contact">Get in touch<i><svg class="i"><use href="#ar"/></svg><svg class="i"><use href="#ar"/></svg></i></a><a class="link" href="#results">See the results</a></div></div>
+  <ul class="firms" aria-label="Companies I’ve worked with"><li>Starberry</li><li>Unisoft</li><li>Deckzi</li></ul>
+  <p class="aside">Search and marketing automation specialist. Six years across local SEO, AI search, email and n8n.</p>
+</div></section>
+
+<section id="results" data-tab="Results"><div class="pin"><h2>Results I’m proud of</h2><div class="rows">
+  <article><b class="num"><i data-from="0" data-to="49">49</i><small>%</small></b><div><h3>More valuation leads at Starberry</h3><p>From SEO and digital marketing for estate agency websites.</p></div></article>
+  <article><b class="num"><i data-from="0" data-to="67">67</i><small>%</small></b><div><h3>More traffic from AI search at Starberry</h3><p>I added schema, tightened entities and reshaped content so answer engines could read it. AI search visibility rose 45% too.</p></div></article>
+  <article><b class="num"><i data-from="0" data-to="68">68</i><small>% less</small></b><div><h3>Time spent managing Google Business Profiles</h3><p>Posting by hand took too long. I built an n8n workflow at Starberry that handles it.</p></div></article>
+  <article><b class="num"><i data-from="9" data-to="35">35</i><small>DA</small></b><div><h3>Domain Authority at Deckzi, up from 9</h3><p>Link acquisition plus technical and content work. Several Top 10 rankings came with it.</p></div></article>
+</div></div></section>
+
+<section id="stack"><h2>What I work with, and what for</h2><div class="cells">
+  <div><p>Find out why a page isn’t showing up, then fix it with the developers.</p><b>Search</b><span>GSC, Ahrefs, SEMrush, BrightLocal, BrightEdge</span></div>
+  <div><p>Take the repeat jobs off people’s desks.</p><b>Automation</b><span>n8n, Make, Zapier, AirOps, MindPal</span></div>
+  <div><p>Give AI workflows good data and a memory.</p><b>AI and data</b><span>Claude, DataForSEO, Exa, Mem0, WebMCP</span></div>
+  <div><p>Send the right email to the right list, and see what it did.</p><b>Email and reporting</b><span>Mailchimp, Mautic, GA, GTM</span></div>
+</div></section>
+
+<section id="tools" data-tab="Tools">
+  <div class="top"><h2>Tools you can use right here</h2><p>They run in your browser. Nothing you type is sent anywhere. The starting text is a made-up example, so swap in your own.</p></div>
+  <div class="reelbox"><div class="reel" id="reel" tabindex="0" role="group" aria-label="Tools">
+    <article class="tool"><h3>Local business schema maker</h3>
+      <div class="two"><label>Business name<input id="s-name" value="Harbour Lane Estate Agents"></label><label>Type<select id="s-type"><option>RealEstateAgent</option><option>LocalBusiness</option><option>Dentist</option><option>Restaurant</option><option>LegalService</option><option>Store</option></select></label>
+      <label>Website<input id="s-url" type="url" value="https://example.com"></label><label>Phone<input id="s-tel" type="tel" value="+44 20 7946 0000"></label>
+      <label>Street<input id="s-street" value="12 Harbour Lane"></label><label>City<input id="s-city" value="Bristol"></label><label>Postcode<input id="s-post" value="BS1 4AA"></label><label>Country code<input id="s-country" value="GB" maxlength="2"></label></div>
+      <pre id="s-out" tabindex="0" aria-label="Schema markup"></pre>
+      <button class="pill" id="s-copy" type="button">Copy the markup<i><svg class="i"><use href="#cp"/></svg><svg class="i"><use href="#cp"/></svg></i></button></article>
+    <article class="tool"><h3>Answer-ready checker</h3>
+      <label>Question you want to answer<input id="a-q" value="How long does it take to sell a house?"></label>
+      <label>Your opening paragraph<textarea id="a-t" rows="6">Welcome to our blog! Buying and selling property is a journey that many people go on at some point in their lives, and our friendly team is always here to help you every single step of the way.</textarea></label>
+      <div class="score" aria-live="polite"><span id="a-n">0</span>/5 <small>signs of a clear answer</small></div><ul class="checks" id="a-list"></ul><small>Rules of thumb for clear writing, not a ranking score.</small></article>
+    <article class="tool"><h3>Search snippet preview</h3>
+      <label>Page title<input id="p-t" value="Estate Agents in Bristol | Free Home Valuation | Harbour Lane Estate Agents"></label><div class="meter"><i></i></div><small id="p-tn"></small>
+      <label>Meta description<textarea id="p-d" rows="4">Thinking of selling in Bristol? Get a free valuation from a local agent who knows your street, and a clear plan for getting your home sold.</textarea></label><div class="meter"><i></i></div><small id="p-dn"></small>
+      <div class="serp"><b id="p-ot"></b><p id="p-od"></p></div><small>Widths are approximate. Google often rewrites both.</small></article>
+  </div><button class="nav" id="prev" aria-label="Previous tool"><svg class="i"><use href="#al"/></svg></button><button class="nav" id="next" aria-label="Next tool"><svg class="i"><use href="#ar"/></svg></button></div>
+</section>
+
+<section id="story" data-tab="Story"><div class="cols">
+  <div class="intro"><h2>From building links to building systems</h2><p class="lead">I’m a marketer first. I started out earning links and rankings one at a time, then moved into email and lead generation. When the manual work got in the way, I learned to automate it.</p></div>
+  <ul class="jobs steps">
+    <li><b>Starberry</b><small>Apr 2023 to Aug 2026</small><p>Local SEO, AI search, email and marketing automation for estate agency websites. Led and mentored four marketers, with productivity up 25%.</p></li>
+    <li><b>Unisoft</b><small>Jul 2022 to Mar 2023</small><p>Email nurture and lead qualification for ERP software, plus technical and on-page SEO that lifted website conversion 5%.</p></li>
+    <li><b>Deckzi</b><small>Jul 2020 to Jun 2022</small><p>SEO from the ground up, and a social audience grown from zero to over 1,000. Also supported search and display ads.</p></li>
+  </ul></div></section>
+
+<section id="more"><div class="cols">
+  <div><h2>More of the work</h2>
+    <details><summary>One property list became four<svg class="i"><use href="#ar"/></svg></summary><p>Buyers, sellers, landlords and investors want different things. Segmenting Starberry’s email campaigns that way lifted property enquiry leads 10%.</p></details>
+    <details><summary>Email that sold ERP software<svg class="i"><use href="#ar"/></svg></summary><p>At Unisoft I nurtured leads by email and sorted marketing-ready from sales-ready. Software sales rose 15%.</p></details>
+    <details><summary>Half the effort on link building<svg class="i"><use href="#ar"/></svg></summary><p>I built workflows for link building and guest posting at Starberry. They cut marketing operational effort by 50%.</p></details>
+    <details><summary>SEO reports that built themselves<svg class="i"><use href="#ar"/></svg></summary><p>At Starberry, n8n pulled rankings through DataForSEO for tracking and reporting, with Exa handling competitor research.</p></details></div>
+  <div><h2>Where I can help</h2><ul class="can"><li>Technical and local SEO</li><li>AI search: AEO and GEO</li><li>Email and lifecycle marketing</li><li>Marketing automation</li><li>Leading a small marketing team</li></ul></div>
+</div></section>
+</main>
+<footer id="contact" data-tab="Contact"><div class="foot"><div><h2>Let’s get you found</h2><a id="mail" href="mailto:brunoel1998@gmail.com">brunoel1998@gmail.com</a>
+  <div class="acts"><button class="pill light" id="copy" type="button">Copy my email<i><svg class="i"><use href="#cp"/></svg><svg class="i"><use href="#cp"/></svg></i></button><a class="link" href="https://www.linkedin.com/in/bruno-lionel-raj" target="_blank" rel="noopener">LinkedIn</a></div></div>
+  <div class="clocks"><div><span>New York</span><b data-z="America/New_York"></b></div><div><span>London</span><b data-z="Europe/London"></b></div><div><span>Coimbatore</span><b data-z="Asia/Kolkata"></b></div><p>I’m based in Coimbatore, India, and open to remote roles with SaaS teams.</p></div></div>
+  <svg id="big" preserveAspectRatio="none" role="img" aria-label="Bruno"></svg></footer>
+<nav id="dock" aria-label="Sections"><button id="now" type="button" aria-expanded="false" aria-controls="tabs"><u></u><span class="roll"></span></button><div id="tabs"></div></nav>
+<div id="toast" role="status"></div>
+<script src="assets/lenis.min.js"></script>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],root=document.documentElement;
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches,touch=matchMedia('(hover:none) and (pointer:coarse)').matches;
+const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),soft=t=>(t=clamp(t),t*t*(3-2*t)),out=t=>1-(1-clamp(t))**3,mix=(a,b,t)=>a+(b-a)*t;
+if(!still)root.classList.add('anim');
+const lenis=!still&&!touch&&window.Lenis?new Lenis({autoRaf:true,lerp:.13}):null;
+
+/* ---------- engine: each scene is drawn for a moment p from 0 to 1. Computers scrub it with the scroll, touch screens play it once by the clock ---------- */
+const dirty=new Set(),put=(e,o)=>{for(const k in o)if(e['$'+k]!==o[k]){e['$'+k]=o[k];k[0]=='-'?e.style.setProperty(k,o[k]):e.style[k]=o[k];dirty.add(e)}};
+const clean=()=>{dirty.forEach(e=>{for(const k of Object.keys(e))if(k[0]=='$'){const n=k.slice(1);n[0]=='-'?e.style.removeProperty(n):e.style[n]='';delete e[k]}});dirty.clear()};
+const acts=[],scene=(el,draw,o={})=>acts.push({el,draw,ms:900,p:-1,goal:0,...o});
+let flow=false,H=innerHeight;
+const layout=()=>{const W=innerWidth;H=innerHeight;flow=!still&&!touch&&W>860&&H>=600;const side=H<=500&&W>H;
+ root.classList.toggle('flow',flow);root.classList.toggle('side',side);root.classList.toggle('tall',!side&&(W<=600||W<=1000&&H>=W*.95));
+ root.style.setProperty('--bar',$('#top').offsetHeight+'px');clean();for(const a of acts){a.prep?.();a.top=a.el.getBoundingClientRect().top+scrollY;a.h=a.el.offsetHeight;if(a.p>=0&&!still)a.draw(a.p)}tick();fit();ends();lenis?.resize()};
+const play=(a,to)=>{if(a.goal==to&&a.p>=0)return;a.goal=to;let last=performance.now();cancelAnimationFrame(a.raf);
+ const f=t=>{a.t=clamp((a.t??a.p)+(a.goal?1:-1)*Math.max(0,t-last)/a.ms);last=t;a.p=a.back?soft(a.t):a.t;a.draw(a.p);if(a.t!=a.goal)a.raf=requestAnimationFrame(f)};a.raf=requestAnimationFrame(f)};
+const tick=()=>{const y=scrollY;if(still)return $('#top').classList.toggle('docked',y>H*.6);
+ for(const a of acts){const near=y+H*1.4>a.top&&y-H*.4<a.top+a.h;if(a.live!==near){a.live=near;a.el.classList.toggle('live',near)}
+  if(a.only&&a.only!=(flow?'flow':'cue'))continue;
+  if(flow){if(near||a.p<0){const p=clamp(a.pin?(y-a.top)/(a.h-H):(y+H-a.top)/(H*(a.len||.92)));if(p!==a.p)a.draw(a.t=a.p=p)}}
+  else if(a.back)a.p<0?a.draw(a.t=a.p=a.goal=y>24?1:0):play(a,y>24?1:0);
+  else if(a.p<0)a.draw(a.t=a.p=0);
+  else if(a.top<y+H*.86)play(a,1)}};
+const pen=document.createElement('canvas').getContext('2d'),glyph=t=>{pen.font='100px Anton,Impact,"Arial Narrow",sans-serif';return pen.measureText(t)};
+
+/* hero: the photo steps right, the word shrinks and lands above the headline at its width, the companies pop in */
+const word=$('.word'),star=$('.star'),say=$('.say'),aside=$('.aside'),firms=$('.firms'),names=[...firms.children];let G;const FACE=.44;
+scene($('#home'),p=>{if(!G)return;const a=soft(p/.6),b=soft((p-.38)/.62),c=soft((p-.6)/.4),R={};for(const k of'xywh')R[k]=mix(mix(G.r0[k],G.r1[k],a),G.r2[k],b);
+ put(word,{transform:`translate(${R.x-G.r0.x}px,${R.y-G.r0.y}px) scale(${R.w/G.r0.w},${R.h/G.r0.h})`,zIndex:p>.68?3:0});
+ put(star,{transform:`translateX(calc(-${FACE*100}% + ${G.dx*a}px))`});put(say,{transform:`translateY(${G.up*c}px)`});put(aside,{opacity:1-soft(p/.2)});
+ names.forEach((e,i)=>{const t=clamp((p-.76-i*.05)/.12),u=t-1;put(e,{transform:`scale(${t?1+2.7*u**3+1.7*u*u:0})`})});$('#top').classList.toggle('docked',p>=1)},
+{pin:true,back:true,ms:880,prep(){const m=glyph('FOUND');word.firstElementChild.setAttribute('y',m.actualBoundingBoxAscent);word.setAttribute('viewBox',`2 0 ${m.width-4} ${m.actualBoundingBoxAscent}`);if(still)return;
+ const P=$('#home .pin').getBoundingClientRect(),q=e=>{const r=e.getBoundingClientRect();return{x:r.left-P.left,y:r.top-P.top,w:r.width,h:r.height}},W=P.width,PH=Math.min(P.height,H),tall=root.classList.contains('tall'),side=root.classList.contains('side');
+ const wide=e=>{const g=document.createRange();g.selectNodeContents(e);return Math.max(...[...g.getClientRects()].map(r=>r.right))-P.left};
+ const r0=q(word),I=q(star),S=q(say),bar=$('#top').offsetHeight+10,cx=W*(tall?.72:side?.8:.74),tw=wide($('h1',say))-S.x,free=S.y-bar;
+ const w=tall?Math.min(W*.43,tw):tw,h=tall?Math.min(90,free*.24):side?Math.min(free-6,70):Math.min(PH*.2,w*.42),gap=tall?12:side?6:Math.max(16,PH*.03),all=h+gap+S.h,up=tall||side?0:Math.min(0,Math.max(bar+all,PH*.52+all/2)-(S.y+S.h)),y2=S.y+up-gap-h;
+ G={r0,r1:{x:S.x,y:r0.y+8,w:Math.max(120,cx-I.w*.2-S.x),h:r0.h*.9},r2:{x:S.x,y:y2,w,h},dx:cx-(I.x+I.w*FACE),up};
+ /* company names: above the word on tall screens, otherwise in the gap between the words and the photo */
+ const l=tall?S.x:wide(say)+20,hair=cx-I.w*.24,room=(tall?hair-10:hair-14)-l,z=clamp(room/3.9,16,tall?W>600?60:36:W*.034),tallH=z*4,left=tall?l:l+Math.max(0,(room-z*3.75)/2);
+ Object.assign(firms.style,{right:'auto',left:left+'px',top:(tall?bar+Math.max(0,(y2-bar-tallH)/2):side?bar+Math.max(0,(PH-bar-tallH)/2):Math.max(bar+14,PH*.5-tallH/2))+'px'});firms.style.setProperty('--z',z+'px')}});
+
+/* results: one number squeezes out the last */
+const rows=$$('.rows article');$('#results').style.setProperty('--n',rows.length);
+const count=(r,t)=>{const i=$('i',r),v=Math.round(mix(+i.dataset.from,+i.dataset.to,soft(t)));if(i.textContent!=v)i.textContent=v};
+scene($('#results'),p=>{const n=rows.length,q=clamp(p*(n-.55)-.02,0,n-1),k=Math.floor(q),u=soft((q-k-.28)/.6);
+ rows.forEach((r,i)=>{const s=i==k?1-u:i==k+1?u:0;put(r,{visibility:s>.004?'visible':'hidden'});if(s<=.004)return;count(r,i>k?u:1);
+  put($('.num',r),{transformOrigin:i==k&&u>0?'0 0':'0 100%',transform:`scaleY(${s.toFixed(4)})`});put(r.lastElementChild,{opacity:(i==k?1-soft(u*2.1):soft((u-.52)*2.1)).toFixed(3),transform:`translateY(${((i==k?-u:1-u)*H*.3).toFixed(1)}px)`})})},{pin:true,only:'flow'});
+rows.forEach(r=>scene(r,p=>{count(r,p);put($('.num',r),{transformOrigin:'0 100%',transform:`scaleY(${mix(.08,1,out(p))})`});put(r.lastElementChild,{opacity:soft((p-.2)/.6).toFixed(3),transform:`translateY(${(1-out(p))*34}px)`})},{only:'cue'}));
+
+/* what I work with: the words light up as you read */
+$$('.cells>div').forEach(f=>{const b=$('p',f);b.innerHTML=b.textContent.trim().split(/\s+/).map(w=>`<i style="font-style:normal">${w}</i>`).join(' ');const W=$$('i',b);
+ scene(f,p=>W.forEach((w,j)=>put(w,{opacity:clamp(.2+.8*((p-.15)/.75*(W.length+4)-j)/4,.2).toFixed(2)})),{len:.66,ms:1300})});
+
+/* tools: a lid that opens */
+const lid=$('.reelbox');scene(lid,p=>{const g=soft((p-.06)/.94);put(lid,{transform:g<.999?`perspective(1500px) rotateX(${(1-g)*52}deg) scale(${.74+.26*g})`:'none'})},{len:.5});
+
+/* story: a line runs down, and each name takes the colour in turn */
+const list=$('.steps'),steps=[...list.children];scene(list,p=>{const a=acts.find(a=>a.el==list),y=flow?clamp((scrollY+H*.52-a.top)/a.h):p;put(list,{'--p':y.toFixed(4)});steps.forEach((l,i)=>l.classList.toggle('lit',Math.min(steps.length-1,Math.floor(y*steps.length))==i))},{len:3,ms:1400});
+steps.forEach(l=>scene(l,p=>put(l,{transform:p<1?`translateX(${(1-out(p))*innerWidth*.3}px)`:'none'}),{len:.55}));
+
+/* yellow band: the text waits until the colour is behind it */
+const band=$('#more');scene(band,p=>{const g=soft(p/.72);put(band,{'--sx':mix(.42,1,g).toFixed(4),'--r':(1-g)*90+'px'});$$('.cols>*',band).forEach((c,i)=>{const k=out((p-.4)/.6);put(c,{transform:k<1?`translateX(${(i?1:-1)*(1-k)*innerWidth*.1}px)`:'none',opacity:soft((p-.5)/.3).toFixed(3)})})});
+
+/* headings rise word by word, once */
+if(!still){const io=new IntersectionObserver(E=>E.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);e.target.classList.add('seen')}}),{rootMargin:'0px 0px -8% 0px'});
+ $$('h2').forEach(h=>{h.innerHTML=h.textContent.split(' ').map((w,i)=>`<span class="wd" style="--i:${i}"><span>${w}</span></span>`).join(' ');io.observe(h)})}
+
+/* footer letters stretch as they arrive, and follow the pointer */
+const big=$('#big'),N=[...'BRUNO'];let xs=[],cap=80,ks=N.map(()=>.16),hot=null,busy=false;
+const fit=()=>{cap=glyph('N').actualBoundingBoxAscent;let x=0;xs=N.map(l=>{const o=x;x+=glyph(l).width+1;return o});big.setAttribute('viewBox',`0 0 ${x} ${cap}`);big.innerHTML=N.map(l=>`<text>${l}</text>`).join('');letters()};
+const letters=()=>[...big.children].forEach((t,i)=>t.setAttribute('transform',`translate(${xs[i]} ${cap+1}) scale(1 ${ks[i]})`));
+const tall=i=>{if(still)return 1;if(hot!=null)return 1.02-.62*Math.min(1,Math.abs((i+.5)/5-hot)*1.9);return clamp(clamp(1-(root.scrollHeight-innerHeight-scrollY)/(innerHeight*.8))*1.7-[.5,.1,.7,.3,.6][i],.16,1)};
+const wave=()=>{let on=false;ks=ks.map((k,i)=>{const g=tall(i);if(Math.abs(g-k)<.002||still)return g;on=true;return k+(g-k)*.14});letters();if(on)requestAnimationFrame(wave);else busy=false};
+const stir=()=>{if(!busy&&(hot!=null||root.scrollHeight-innerHeight-scrollY<innerHeight*1.5)){busy=true;requestAnimationFrame(wave)}};
+big.onpointermove=e=>{const b=big.getBoundingClientRect();hot=(e.clientX-b.left)/b.width;stir()};big.onpointerleave=()=>{hot=null;stir()};
+
+/* dock: the section name rolls with the scroll, every tab on hover, focus or tap */
+const dock=$('#dock'),tabs=$('#tabs'),roll=$('.roll'),parts=$$('[data-tab]');let cur='',from=0,shut,hold=0;
+tabs.innerHTML=parts.map(s=>`<a href="#${s.id}">${s.dataset.tab}</a>`).join('');
+const open=o=>{clearTimeout(shut);dock.style.setProperty('--w',Math.min(innerWidth-20,innerWidth<=600?1e4:tabs.scrollWidth+4)+'px');dock.classList.toggle('open',o);$('#now').setAttribute('aria-expanded',o)};
+const mark=id=>{if(id==cur)return;cur=id;const s=document.getElementById(id),down=scrollY>=from?1:-1,b=document.createElement('b'),old=roll.lastElementChild;b.textContent=s.dataset.tab;if(old&&!still)b.style.transform=`translateY(${-100*down}%)`;roll.append(b);b.offsetHeight;b.style.transform='';if(old){old.style.transform=`translateY(${100*down}%)`;old.style.opacity=0;setTimeout(()=>old.remove(),still?0:500)}
+ $$('a',tabs).forEach(a=>{const on=a.hash=='#'+id;a.classList.toggle('on',on);on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});$('#now').setAttribute('aria-label',s.dataset.tab+', show all sections')};
+const spy=()=>{if(Date.now()>hold){let id='home';for(const s of parts)if(s.getBoundingClientRect().top<=innerHeight*.45)id=s.id;mark(id)}from=scrollY};
+dock.onpointerenter=e=>e.pointerType=='mouse'&&open(true);dock.onpointerleave=e=>e.pointerType=='mouse'&&(shut=setTimeout(open,220,false));
+$('#now').onclick=()=>open(true);dock.addEventListener('focusin',()=>open(true));dock.addEventListener('focusout',e=>dock.contains(e.relatedTarget)||open(false));
+document.addEventListener('pointerdown',e=>dock.contains(e.target)||open(false));dock.addEventListener('keydown',e=>{if(e.key=='Escape'){open(false);document.activeElement.blur()}});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]'),t=a&&document.getElementById(a.hash.slice(1));if(!t||e.metaKey||e.ctrlKey)return;e.preventDefault();hold=Date.now()+1400;const y=t.id=='home'?0:t.getBoundingClientRect().top+scrollY;lenis?lenis.scrollTo(y,{duration:1.25,force:true}):scrollTo({top:y,behavior:still?'auto':'smooth'});mark(t.id);if(dock.contains(a))setTimeout(()=>{open(false);document.activeElement.blur()},350)});
+addEventListener('scroll',()=>{tick();stir();spy()},{passive:true});addEventListener('scrollend',()=>{hold=0;spy()});
+
+/* carousel */
+const reel=$('#reel'),cards=[...reel.children],gap=()=>cards[1].offsetLeft-cards[0].offsetLeft,ends=()=>{$('#prev').disabled=reel.scrollLeft<8;$('#next').disabled=reel.scrollLeft>reel.scrollWidth-reel.clientWidth-8},step=d=>reel.scrollBy({left:d*gap(),behavior:still?'auto':'smooth'});
+$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);reel.addEventListener('scroll',ends,{passive:true});reel.onkeydown=e=>{if(e.target==reel&&/^Arrow(Left|Right)$/.test(e.key)){e.preventDefault();step(e.key=='ArrowRight'?1:-1)}};
+
+/* tool 1: schema. "<" is escaped so a value can never close the script tag */
+const val=i=>$('#'+i).value.trim();
+const schema=()=>{const drop=o=>Object.fromEntries(Object.entries(o).filter(([,v])=>v)),d=drop({'@context':'https://schema.org','@type':val('s-type'),name:val('s-name'),url:val('s-url'),telephone:val('s-tel')}),a=drop({streetAddress:val('s-street'),addressLocality:val('s-city'),postalCode:val('s-post'),addressCountry:val('s-country').toUpperCase()});if(Object.keys(a).length)d.address={'@type':'PostalAddress',...a};$('#s-out').textContent='<script type="application/ld+json">\n'+JSON.stringify(d,null,2).replace(/</g,'\\u003c')+'\n<\/script>'};
+/* tool 2: plain checks on an opening paragraph */
+const answer=()=>{const t=val('a-t'),words=t.match(/[\p{L}\p{N}'’]+/gu)||[],lines=t.split(/[.!?]+(?:\s|$)/).filter(s=>s.trim()),first=(lines[0]||'').toLowerCase(),keys=(val('a-q').toLowerCase().match(/[\p{L}\p{N}]+/gu)||[]).filter(w=>w.length>3&&!/^(what|when|where|which|does|long|much|many|with|from|have|should|take|this|that|your)$/.test(w)),hit=keys.filter(k=>first.includes(k)).length;
+ const C=[[keys.length>0&&hit>=keys.length/2,'First sentence uses the words in the question'],[words.length>0&&!/^(welcome|hello|hi\b|in today|are you|have you)/i.test(t),'Starts with the answer, not a greeting'],[/\d/.test(t),'Gives a number, date or price'],[words.length>=20&&words.length<=60,`Between 20 and 60 words (yours: ${words.length})`],[lines.length>0&&words.length/lines.length<=20,'Sentences average 20 words or fewer']];
+ $('#a-n').textContent=C.filter(c=>c[0]).length;$('#a-list').replaceChildren(...C.map(([ok,t])=>{const l=document.createElement('li'),b=document.createElement('b');b.textContent=ok?'Yes':'Not yet';if(!ok)l.className='no';l.append(b,t);return l}))};
+/* tool 3: pixel widths, the way a results page cuts text */
+const snip=()=>[['p-t','p-tn','p-ot','20px Arial',580],['p-d','p-dn','p-od','14px Arial',920]].forEach(([i,n,o,f,max],j)=>{let t=val(i);pen.font=f;const w=t=>pen.measureText(t).width,full=Math.round(w(t)),m=$$('.meter')[j];m.classList.toggle('over',full>max);m.firstChild.style.width=clamp(full/max)*100+'%';$('#'+n).textContent=full>max?`About ${full-max}px too long, so it may be cut`:`Fits, with about ${max-full}px spare`;if(full>max){while(w(t+' ...')>max)t=t.slice(0,-1);t=t.trimEnd()+' ...'}$('#'+o).textContent=t});
+/* what you typed stays in this browser */
+const fields=$$('.tool input,.tool textarea,.tool select'),work=()=>{schema();answer();snip()};fields.forEach(f=>{try{f.value=localStorage.getItem('bruno-'+f.id)??f.value}catch{}f.oninput=()=>{work();try{localStorage.setItem('bruno-'+f.id,f.value)}catch{}}});work();
+
+/* copy, clocks, typed searches */
+let tt;const copy=(b,t)=>{const say=m=>{$('#toast').textContent=m;$('#toast').classList.add('on');clearTimeout(tt);tt=setTimeout(()=>$('#toast').classList.remove('on'),2200)};b.onclick=()=>navigator.clipboard?navigator.clipboard.writeText(t()).then(()=>say('Copied'),()=>say('Select the text to copy it')):say('Select the text to copy it')};
+copy($('#copy'),()=>$('#mail').textContent);copy($('#s-copy'),()=>$('#s-out').textContent);
+const time=()=>$$('[data-z]').forEach(b=>b.textContent=new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:b.dataset.z}));time();setInterval(time,15000);
+/* the search bar types by itself, only while the hero is on a wide screen */
+if(!still){const Q=['estate agents near me','what is my house worth','best crm for landlords','dentist open today'],T=$('#typed');let q=0,c=Q[0].length,back=true;const type=()=>{if(!T.offsetWidth||scrollY>innerHeight*2.2)return setTimeout(type,1500);c+=back?-1:1;T.textContent=Q[q].slice(0,c);let w=back?28:70;if(back&&!c){back=false;q=(q+1)%Q.length;w=350}else if(!back&&c==Q[q].length){back=true;w=2400}setTimeout(type,w)};setTimeout(type,2600)}
+
+/* a refresh opens on the hero; the back button returns to the old place */
+if(performance.getEntriesByType('navigation')[0]?.type!='back_forward'){history.scrollRestoration='manual';const id=location.hash.slice(1);scrollTo(0,0);addEventListener('load',()=>{const t=id&&document.getElementById(id);if(t)scrollTo({top:t.getBoundingClientRect().top+scrollY,behavior:'instant'});setTimeout(()=>history.scrollRestoration='auto',400)})}
+layout();spy();document.fonts.load('100px Anton').then(()=>document.fonts.ready).then(layout,()=>{});addEventListener('load',layout);
+/* phones change height as the address bar hides: react only to a real turn, and keep the reader's place */
+let rw=innerWidth,rh=innerHeight,spot=null;addEventListener('scroll',()=>{if(innerWidth!=rw)return;spot=null;if(scrollY<H*.5)return;for(const e of $$('.rows article,.cells>div,.tool,.steps li,section,footer')){const r=e.getBoundingClientRect();if(r.top<=80&&r.bottom>80){spot=[e,(80-r.top)/r.height];break}}},{passive:true});
+addEventListener('resize',()=>{if(innerWidth==rw&&Math.abs(innerHeight-rh)<160)return;const turned=touch&&innerWidth!=rw&&spot;rw=innerWidth;rh=innerHeight;layout();if(turned&&turned[0].id!='home'){const r=turned[0].getBoundingClientRect();scrollTo({top:Math.max(0,scrollY+r.top+r.height*turned[1]-80),behavior:'instant'})}});
+}
+</script>
+</body>
+</html>
