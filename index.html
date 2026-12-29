@@ -6,6 +6,10 @@
 <title>Bruno Lionel Raj, search and marketing automation</title>
 <meta name="claude:search" content="Portfolio site of a search and marketing automation specialist. Cobalt hero with his photo in front of the giant yellow word FOUND, sections that change shape as you scroll, three working SEO tools, career story and contact details.">
 <meta name="description" content="Search and marketing automation specialist. Six years across local SEO, technical SEO, AI search, email and n8n automation.">
+<link rel="canonical" href="https://brunorajai.github.io/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://brunorajai.github.io/"><meta property="og:title" content="Bruno Lionel Raj, search and marketing automation">
+<meta property="og:description" content="I get businesses found on Google and in AI answers. Local SEO, AI search, email and automation."><meta property="og:image" content="https://brunorajai.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Bruno Lionel Raj in front of the word FOUND"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#12131a">
 <link rel="icon" href="assets/icon.png">
 <link rel="preload" href="assets/anton.woff2" as="font" type="font/woff2" crossorigin>
@@ -80,6 +84,13 @@ section{padding:clamp(104px,10vw,170px) var(--pad);overflow-x:clip}
 .meter{height:8px;border-radius:9px;background:rgba(18,19,26,.18);overflow:hidden}.meter i{display:block;height:100%;width:0;background:var(--black);transition:width .3s}.meter.over i{background:#c2210f}
 .nav{position:absolute;top:50%;z-index:2;width:52px;height:52px;border:0;border-radius:16px;background:rgba(18,19,26,.85);box-shadow:inset 0 0 0 1.2px rgba(255,255,255,.5);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:opacity .2s}.nav:disabled{opacity:0;pointer-events:none}#prev{left:8px}#next{right:8px}
 
+/* clients */
+#clients{display:grid;grid-template-columns:5fr 4fr;gap:56px 4vw}#clients h2,.many{grid-column:1/-1}.set p{margin:.35em 0 20px;color:var(--soft)}
+.logos{--n:4;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:12px;perspective:1100px}.five .logos{--n:5}.many .logos{--n:8}
+.logos a,.logos span{display:grid;place-items:center;aspect-ratio:3/2;padding:10px;border-radius:14px;background:#fff;color:var(--black);font-weight:600;font-size:15px;line-height:1.15;text-align:center;text-decoration:none;box-shadow:inset 0 0 0 1px var(--line)}
+.logos img{width:100%;height:100%;min-height:0;object-fit:contain}.logos a{transition:transform .25s}.logos a:active{transform:scale(.96)}@media(hover:hover){.logos a:hover{transform:translateY(-4px)}}
+@media(max-width:1000px){#clients{grid-template-columns:minmax(0,1fr)}.many .logos{--n:6}}@media(max-width:700px){.logos,.five .logos,.many .logos{--n:3;gap:8px}.logos a,.logos span{padding:8px;font-size:14px}}
+.mark{display:block;width:auto;height:34px;margin:12px 0 4px}
 /* story */
 #story{background:radial-gradient(60% 70% at 0 0,#2b2e40,transparent 70%)}#story .cols{display:grid;grid-template-columns:.9fr 1.1fr;gap:6vw;align-items:start}
 .intro{position:sticky;top:110px}.lead{font-size:clamp(18px,1.5vw,21px);margin-top:24px;max-width:46ch;color:var(--soft)}
@@ -133,7 +144,7 @@ footer{min-height:100svh;display:flex;flex-direction:column;justify-content:spac
   <div class="star"><img class="shade" src="assets/shadow.webp" alt=""><img id="photo" fetchpriority="high" src="assets/bruno.webp" srcset="assets/bruno-s.webp 640w,assets/bruno.webp 1139w" sizes="(max-width:600px) 115vw,75vh" width="1139" height="1193" alt="Bruno Lionel Raj, in a black jacket and shirt">
     <div class="query" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l5 5"/></svg><b id="typed">estate agents near me</b></div></div>
   <div class="say"><h1>I’m Bruno. I get businesses found on Google and in AI answers.</h1><div><a class="pill" href="#contact">Get in touch<i><svg class="i"><use href="#ar"/></svg><svg class="i"><use href="#ar"/></svg></i></a><a class="link" href="#results">See the results</a></div></div>
-  <ul class="firms" aria-label="Companies I’ve worked with"><li>Starberry</li><li>Unisoft</li><li>Deckzi</li></ul>
+  <ul class="firms" aria-label="Companies I’ve worked with"><li>MinoriLabs</li><li>Starberry</li><li>Unisoft</li><li>Deckzi</li></ul>
   <p class="aside">Search and marketing automation specialist. Six years across local SEO, AI search, email and n8n.</p>
 </div></section>
 
@@ -174,10 +185,53 @@ footer{min-height:100svh;display:flex;flex-direction:column;justify-content:spac
 <section id="story" data-tab="Story"><div class="cols">
   <div class="intro"><h2>From building links to building systems</h2><p class="lead">I’m a marketer first. I started out earning links and rankings one at a time, then moved into email and lead generation. When the manual work got in the way, I learned to automate it.</p></div>
   <ul class="jobs steps">
-    <li><b>Starberry</b><small>Apr 2023 to Aug 2026</small><p>Local SEO, AI search, email and marketing automation for estate agency websites. Led and mentored four marketers, with productivity up 25%.</p></li>
+    <li><b>MinoriLabs</b><small>Sep 2026 to now</small><p>Technical SEO for ecommerce sites, plus content and structured data for AI search. I built a Claude reporting agent and an SEO dashboard that cut manual reporting work by 90%.</p></li>
+    <li><b>Starberry</b><img class="mark" src="assets/logos/starberry.webp" width="258" height="64" alt="Starberry logo" loading="lazy"><small>Apr 2023 to Aug 2026</small><p>Local SEO, AI search, email and marketing automation for estate agency websites. Led and mentored four marketers, with productivity up 25%.</p></li>
     <li><b>Unisoft</b><small>Jul 2022 to Mar 2023</small><p>Email nurture and lead qualification for ERP software, plus technical and on-page SEO that lifted website conversion 5%.</p></li>
     <li><b>Deckzi</b><small>Jul 2020 to Jun 2022</small><p>SEO from the ground up, and a social audience grown from zero to over 1,000. Also supported search and display ads.</p></li>
   </ul></div></section>
+
+<section id="clients" data-tab="Clients"><h2>Brands I’ve worked on</h2>
+  <div class="set five"><h3>Website SEO</h3><p>Rankings, search visibility and organic traffic.</p><ul class="logos">
+    <li><a href="https://www.slideegg.com/" target="_blank" rel="noopener"><img src="assets/logos/slideegg.webp" alt="SlideEgg" loading="lazy"></a></li>
+    <li><a href="https://trytrabby.com/" target="_blank" rel="noopener"><img src="assets/logos/trytrabby.webp" alt="TryTrabby" loading="lazy"></a></li>
+    <li><a href="https://www.goodbookserp.com/" target="_blank" rel="noopener"><img src="assets/logos/goodbooks.webp" alt="GoodBooks ERP" loading="lazy"></a></li>
+    <li><a href="https://www.twinhomebuyer.com/" target="_blank" rel="noopener" style="background:#0b1a33"><img src="assets/logos/twin.webp" alt="Twin Home Buyer" loading="lazy"></a></li>
+    <li><a href="https://www.ecatering.irctc.co.in/" target="_blank" rel="noopener"><img src="assets/logos/food-on-track.webp" alt="IRCTC eCatering, Food on Track" loading="lazy"></a></li>
+  </ul></div>
+  <div class="set four"><h3>Social media and ad campaigns</h3><p>Brand pages, content calendars and campaign planning.</p><ul class="logos">
+    <li><a href="https://www.instagram.com/slide_egg/" target="_blank" rel="noopener"><img src="assets/logos/slideegg.webp" alt="SlideEgg" loading="lazy"></a></li>
+    <li><a href="https://www.linkedin.com/company/career-zone-worldwide/" target="_blank" rel="noopener">Career Zone</a></li>
+    <li><a href="https://www.linkedin.com/company/byrut-business-solutions/" target="_blank" rel="noopener">Byrut</a></li>
+    <li><a href="https://www.instagram.com/onejuandiaz/" target="_blank" rel="noopener">Juan Diaz</a></li>
+  </ul></div>
+  <div class="set many"><h3>Email marketing for UK estate agents</h3><p>Campaigns, newsletters and client nurture, run in BriefYourMarket.</p><ul class="logos">
+    <li><a href="https://cheltonbrown.co.uk/" target="_blank" rel="noopener"><img src="assets/logos/chelton-brown.webp" alt="Chelton Brown" loading="lazy"></a></li>
+    <li><a href="https://www.bondresidential.co.uk/" target="_blank" rel="noopener" style="background:#0b2238"><img src="assets/logos/bond.svg" alt="Bond Residential" loading="lazy"></a></li>
+    <li><a href="https://www.josephscott.net/" target="_blank" rel="noopener" style="background:#0033cc"><img src="assets/logos/joseph-scott.webp" alt="Joseph Scott" loading="lazy"></a></li>
+    <li><a href="https://www.elmsestates.co.uk/" target="_blank" rel="noopener" style="background:#1f2a22"><img src="assets/logos/elms.webp" alt="Elms Estates" loading="lazy"></a></li>
+    <li><a href="https://www.seths.co.uk/" target="_blank" rel="noopener"><img src="assets/logos/seths.webp" alt="Seths" loading="lazy"></a></li>
+    <li><a href="https://town-property.com/" target="_blank" rel="noopener" style="background:#23252e"><img src="assets/logos/town.svg" alt="Town Property" loading="lazy"></a></li>
+    <li><a href="https://www.greenbankproperty.co.uk/" target="_blank" rel="noopener" style="background:#000"><img src="assets/logos/greenbank.webp" alt="Greenbank Property" loading="lazy"></a></li>
+    <li><a href="https://www.reastonbrown.co.uk/" target="_blank" rel="noopener" style="background:#1a1a5e"><img src="assets/logos/reaston.webp" alt="Reaston Brown" loading="lazy"></a></li>
+    <li><a href="https://hendersonconnellan.co.uk/" target="_blank" rel="noopener" style="background:#17181f"><img src="assets/logos/henderson.webp" alt="Henderson Connellan" loading="lazy"></a></li>
+    <li><a href="https://www.selbonproperty.co.uk/" target="_blank" rel="noopener" style="background:#4a5064"><img src="assets/logos/selbon.webp" alt="Selbon Property" loading="lazy"></a></li>
+    <li><a href="https://thebespokeagent.co.uk/" target="_blank" rel="noopener" style="background:#23252e"><img src="assets/logos/bespoke.webp" alt="The Bespoke Agent" loading="lazy"></a></li>
+    <li><a href="https://www.farrowfarrow.co.uk/" target="_blank" rel="noopener" style="background:#000"><img src="assets/logos/farrow.webp" alt="Farrow &amp; Farrow" loading="lazy"></a></li>
+    <li><a href="https://www.mooreallen.co.uk/" target="_blank" rel="noopener">Moore Allen</a></li>
+    <li><a href="https://oakwood-estates.co.uk/" target="_blank" rel="noopener">Oakwood Estates</a></li>
+    <li><a href="https://www.bernardsestates.co.uk/" target="_blank" rel="noopener">Bernards Estates</a></li>
+    <li><a href="https://www.declanjames.co.uk/" target="_blank" rel="noopener">Declan James</a></li>
+    <li><a href="https://jewelhomes.co.uk/" target="_blank" rel="noopener">Jewel Homes</a></li>
+    <li><a href="https://mannyklarico.co.uk/" target="_blank" rel="noopener">Manny Klarico</a></li>
+    <li><span>Brandon’s Estates</span></li>
+    <li><span>Lane and Bennetts</span></li>
+    <li><span>Oscars</span></li>
+    <li><span>Grove Properties</span></li>
+    <li><span>Marena Murray</span></li>
+    <li><span>Paul O’Shea Homes</span></li>
+  </ul></div>
+</section>
 
 <section id="more"><div class="cols">
   <div><h2>More of the work</h2>
@@ -235,7 +289,7 @@ scene($('#home'),p=>{if(!G)return;const a=soft(p/.6),b=soft((p-.38)/.62),c=soft(
  const w=tall?Math.min(W*.43,tw):tw,h=tall?Math.min(90,free*.24):side?Math.min(free-6,70):Math.min(PH*.2,w*.42),gap=tall?12:side?6:Math.max(16,PH*.03),all=h+gap+S.h,up=tall||side?0:Math.min(0,Math.max(bar+all,PH*.52+all/2)-(S.y+S.h)),y2=S.y+up-gap-h;
  G={r0,r1:{x:S.x,y:r0.y+8,w:Math.max(120,cx-I.w*.2-S.x),h:r0.h*.9},r2:{x:S.x,y:y2,w,h},dx:cx-(I.x+I.w*FACE),up};
  /* company names: above the word on tall screens, otherwise in the gap between the words and the photo */
- const l=tall?S.x:wide(say)+20,hair=cx-I.w*.24,room=(tall?hair-10:hair-14)-l,z=clamp(room/3.9,16,tall?W>600?60:36:W*.034),tallH=z*4,left=tall?l:l+Math.max(0,(room-z*3.75)/2);
+ const l=tall?S.x:wide(say)+20,hair=cx-I.w*.24,room=(tall?hair-10:hair-14)-l,em=Math.max(...names.map(e=>glyph(e.textContent).width))/100,z=clamp(Math.min(room/(em+.15),(tall?y2-bar:PH-bar)/5.6),14,tall?W>600?60:36:W*.034),tallH=z*5.4,left=tall?l:l+Math.max(0,(room-z*em)/2);
  Object.assign(firms.style,{right:'auto',left:left+'px',top:(tall?bar+Math.max(0,(y2-bar-tallH)/2):side?bar+Math.max(0,(PH-bar-tallH)/2):Math.max(bar+14,PH*.5-tallH/2))+'px'});firms.style.setProperty('--z',z+'px')}});
 
 /* results: one number squeezes out the last */
@@ -256,6 +310,9 @@ const lid=$('.reelbox');scene(lid,p=>{const g=soft((p-.06)/.94);put(lid,{transfo
 /* story: a line runs down, and each name takes the colour in turn */
 const list=$('.steps'),steps=[...list.children];scene(list,p=>{const a=acts.find(a=>a.el==list),y=flow?clamp((scrollY+H*.52-a.top)/a.h):p;put(list,{'--p':y.toFixed(4)});steps.forEach((l,i)=>l.classList.toggle('lit',Math.min(steps.length-1,Math.floor(y*steps.length))==i))},{len:3,ms:1400});
 steps.forEach(l=>scene(l,p=>put(l,{transform:p<1?`translateX(${(1-out(p))*innerWidth*.3}px)`:'none'}),{len:.55}));
+
+/* clients: tiles turn over in a wave */
+$$('.logos').forEach(g=>{const T=[...g.children];scene(g,p=>T.forEach((t,i)=>{const k=out((p-i/T.length*.55)/.45);put(t,{transform:k<1?`rotateX(${(1-k)*-85}deg)`:'none',opacity:k.toFixed(3)})}),{len:.6})});
 
 /* yellow band: the text waits until the colour is behind it */
 const band=$('#more');scene(band,p=>{const g=soft(p/.72);put(band,{'--sx':mix(.42,1,g).toFixed(4),'--r':(1-g)*90+'px'});$$('.cols>*',band).forEach((c,i)=>{const k=out((p-.4)/.6);put(c,{transform:k<1?`translateX(${(i?1:-1)*(1-k)*innerWidth*.1}px)`:'none',opacity:soft((p-.5)/.3).toFixed(3)})})});
